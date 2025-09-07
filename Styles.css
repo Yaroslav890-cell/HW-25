@@ -1,0 +1,27 @@
+.wrapper{
+position: relative;
+width: 300px;
+height: 300px;
+margin: 50px auto;
+}
+.square{
+  width: 100px;
+  height: 100px;
+  position: absolute;
+}
+.pink{
+background-color:palevioletred;
+top: 50px;
+left: 50px;
+}
+.blue{
+background-color: skyblue;
+top: 100px;
+left: 100px;
+z-index: 1;
+}
+.green{
+background-color:mediumseagreen ;
+top: 150px;
+left: 150px;
+}
